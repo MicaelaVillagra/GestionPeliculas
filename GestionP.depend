@@ -1,0 +1,14 @@
+# depslib dependency file v1.0
+1782940402 source:/home/mica/Codigo/GestionDePeliculas/GestionP/Funciones.cpp
+	<iostream>
+	<cstdlib>
+	"Funciones.h"
+
+1782939215 /home/mica/Codigo/GestionDePeliculas/GestionP/Funciones.h
+
+1782939768 source:/home/mica/Codigo/GestionDePeliculas/GestionP/main.cpp
+	<iostream>
+	<cstdlib>
+	<clocale>
+	"Funciones.h"
+
